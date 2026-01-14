@@ -1,0 +1,15 @@
+after installing git
+where git
+git installing
+git add *
+ctrl+shift+g 
+to add user name and password- git commit -m then follow the instruction to add the username and email
+ - m "initial commit"
+ uv add arch jupyterlab # to add two packages at a time
+ ctrl + shift + e takes you back to file explorer on the left
+ git add * to be in the buffer
+ git commit -m "message"
+
+ To add repository 
+ GO to github and run in the terminal of vs code (git remote add origin https://github.com/IshanMajumder/time-series)
+ To check whether cloud repo is there or not git remote -v
